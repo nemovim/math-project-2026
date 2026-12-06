@@ -7,7 +7,15 @@
 | 1. 고정 피처 조합 | 2021년에 학습한 모델로 2022년 전체를 판정 | 전력량, 날씨, 최근 사용 이력 중 어떤 정보가 도움이 되는가? |
 | 2. 피처 자동 선택 | 매월 직전 달까지 학습하고 다음 한 달을 판정 | 단일 피처를 허용하면 오탐과 미탐이 어떻게 달라지는가? |
 
-저장소 루트에서 `python 2/f1_auto.py`를 실행하면 두 번째 실험의 기본 모델 C가 실행된다.
+두 실험은 [학습 데이터](training.csv)와 [평가 데이터](testing.csv)를 공유한다. 저장소 루트에서 아래 명령으로 각각 실행할 수 있다. Python 3.10 이상을 사용한다.
+
+| 실험 | 실행 명령 | 결과 |
+|---|---|---|
+| 고정 피처 조합 | `python 2/fixed/plot.py` | [확률밀도, 임계값, 결정경계, 결과 표](fixed/plots/) |
+| 월별 자동 선택 | `python 2/f1_auto.py` | [기본 모델 C의 월별 피처와 임계값](results/allow-single-selection.csv) |
+| 자동 선택 규칙 비교 | `python 2/compare_f1.py` | [A·B·C 연간 성적](results/comparison.csv) |
+
+고정 실험의 그래프를 만들려면 먼저 `python -m pip install numpy matplotlib`을 실행한다. 월별 분류와 세 방식의 성능 비교에는 Python 표준 라이브러리만 사용한다.
 
 ## 1. 고정 피처 조합 비교
 
@@ -17,16 +25,16 @@
 - **직전 7일 평균 대비 당일 전력량 편차 + 직전 14일 전력량 표준편차** — 일주일 평균에서 얼마나 벗어났는지와 최근 2주 동안 사용량이 평소 얼마나 흔들렸는지를 함께 본다. 평균과 표준편차는 판정일 이전 기록으로 계산했다.
 - **불쾌지수 단독** — 당일 전력량을 추가했을 때 성능이 어떻게 달라지는지 비교하는 기준이다.
 
-[네 피처의 확률밀도 비교](https://github.com/nemovim/math-project-2026/blob/e41898a464878c388a3d78d4baa5e7552ef19d1a/2/plots/feature-densities.png)
+[네 피처의 확률밀도 비교](fixed/plots/feature-densities.png)
 
 ### 모델과 검증
 
-정상일과 이상치일의 비율로 클래스별 사전확률을 구하고, 각 클래스의 피처 평균과 분산으로 가우시안 밀도를 적합했다. 피처가 클래스 내에서 조건부 독립이라고 가정해 **사전확률 × 피처별 밀도의 곱**으로 각 클래스의 점수를 구한다. 이상치 점수를 두 클래스의 점수 합으로 나눈 값이 임계값 이상이면 이상치로 판정한다. [고정 조합 모델 구현](https://github.com/nemovim/math-project-2026/blob/e41898a464878c388a3d78d4baa5e7552ef19d1a/2/bayes.py)
+정상일과 이상치일의 비율로 클래스별 사전확률을 구하고, 각 클래스의 피처 평균과 분산으로 가우시안 밀도를 적합했다. 피처가 클래스 내에서 조건부 독립이라고 가정해 **사전확률 × 피처별 밀도의 곱**으로 각 클래스의 점수를 구한다. 이상치 점수를 두 클래스의 점수 합으로 나눈 값이 임계값 이상이면 이상치로 판정한다. [고정 조합 모델 구현](fixed/bayes.py)
 
 1. **임계값 선택**
    - **월별 검증 확률 계산** 클래스별 분산을 추정하려면 학습 구간에 정상일과 이상치일이 각각 최소 2일 필요하다. 이 조건을 처음 충족한 2021년 7월부터 12월까지 검증했다. 7월은 6월까지의 데이터로, 8월은 7월까지의 데이터로 학습해 예측하는 방식으로 조합별 이상치 사후확률 **184일치**를 모았다.
    - **99개 후보 비교** 임계값을 **0.01부터 0.99까지 0.01 간격**으로 바꿨다. 후보마다 사후확률이 임계값 이상인 날을 이상치로 판정하고, 184일 전체의 예측을 실제 라벨과 비교해 이상치 F1을 계산했다. F1은 이상치 판정의 정밀도와 재현율을 함께 반영한다.
-   - **조합별 임계값 확정** 검증 F1이 가장 높은 임계값을 골랐다. F1이 같으면 기본값 **0.50에 가장 가까운 후보**를 선택했다. [임계값별 검증 그래프](https://github.com/nemovim/math-project-2026/blob/e41898a464878c388a3d78d4baa5e7552ef19d1a/2/plots/threshold-tuning.png) · [시계열 교차검증 참고](https://otexts.com/fpp3/toolbox.html#time-series-cross-validation)
+   - **조합별 임계값 확정** 검증 F1이 가장 높은 임계값을 골랐다. F1이 같으면 기본값 **0.50에 가장 가까운 후보**를 선택했다. [임계값별 검증 그래프](fixed/plots/threshold-tuning.png) · [시계열 교차검증 참고](https://otexts.com/fpp3/toolbox.html#time-series-cross-validation)
 2. **최종 평가** — 직전 14일 기록을 확보할 수 있는 2021년 **351일**로 다시 학습하고, 선택한 임계값을 2022년 **365일**에 적용했다. 테스트의 실제 이상치는 **47일**이었다.
 
 ### 2022년 고정 조합 결과
@@ -37,22 +45,22 @@
 | 7일 평균 대비 편차 + 14일 표준편차 | 6.35% | 0.26 | 24.39% | 10 / 47 | 25일 |
 | 불쾌지수 단독 | 92.63% | 0.39 | 90.91% | 45 / 47 | 7일 |
 
-[기본 임계값과 검증으로 선택한 임계값의 2022년 테스트 결과 비교](https://github.com/nemovim/math-project-2026/blob/e41898a464878c388a3d78d4baa5e7552ef19d1a/2/plots/model-results.png) · [기본값과 튜닝값의 결정경계 비교](https://github.com/nemovim/math-project-2026/blob/e41898a464878c388a3d78d4baa5e7552ef19d1a/2/plots/bayesian-decision-regions.png)
+![기본 임계값과 검증으로 선택한 임계값의 2022년 테스트 결과 비교](fixed/plots/model-results.png)
+
+[기본값과 튜닝값의 결정경계 비교](fixed/plots/bayesian-decision-regions.png)
 
 당일 전력량과 불쾌지수를 함께 쓰면 이상일 47일을 모두 찾아냈다. 불쾌지수만 쓰면 두 날을 놓쳤지만 오탐이 13일에서 7일로 줄었다. 불쾌지수 단독의 경우 검증에서 고른 임계값보다 기본값 0.50의 테스트 F1이 더 높았다. 과거 검증에서 좋았던 임계값이 다음 해에도 가장 좋다는 보장은 없다.
 
-<details>
-<summary>고정 조합 실험을 재현하는 방법</summary>
+### 고정 조합 실험 실행
 
-[최초 실험의 README](https://github.com/nemovim/math-project-2026/blob/e41898a464878c388a3d78d4baa5e7552ef19d1a/2/README.md)와 [그래프 생성 코드](https://github.com/nemovim/math-project-2026/blob/e41898a464878c388a3d78d4baa5e7552ef19d1a/2/plot.py)는 커밋 `e41898a`에 있다. 현재 작업 폴더를 그대로 두고 원본 코드를 실행하려면 저장소 루트에서 아래 명령을 사용한다. 새로 생기는 `../math-project-fixed/2/plots/`에 그래프 세 장과 결과 표 한 장이 저장된다.
+[고정 조합의 모델 코드](fixed/bayes.py)와 [그래프 생성 코드](fixed/plot.py)를 `fixed/`에 두었다. [원본 실험](https://github.com/nemovim/math-project-2026/tree/e41898a464878c388a3d78d4baa5e7552ef19d1a/2)에서 데이터와 그림의 경로만 조정했다. 아래 명령은 세 조합의 임계값을 검증하고 2022년 결과를 계산해 `2/fixed/plots/`에 그림 네 개를 저장한다.
 
 ```bash
-git worktree add --detach ../math-project-fixed e41898a
-python -m pip install matplotlib
-python ../math-project-fixed/2/plot.py
+python -m pip install numpy matplotlib
+python 2/fixed/plot.py
 ```
 
-</details>
+고정 모델의 기본 설정인 당일 전력량과 불쾌지수, 임계값 0.50만 확인하려면 `python 2/fixed/bayes.py -t 2/training.csv -u 2/testing.csv`를 실행한다. 이 명령은 14일 이력이 필요 없는 두 피처로 2021년 전체를 학습한다. 위 표에서는 세 조합을 공통 조건에서 비교하기 위해 첫 14일을 제외했다.
 
 ## 2. 검증 F1 기반 피처 자동 선택
 
