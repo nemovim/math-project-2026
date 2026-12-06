@@ -1,0 +1,344 @@
+family,evaluate_on,fit_through,n_normal,n_outlier,used_primary_fallback,step,role,feature,ap_months,win_months,past_ap,baseline_ap,density_overlap,separation,max_abs_r,score,decision,used_for_chosen_size
+Discomfort index,2021-07,2021-06-30,164,3,False,0,observed demand,power,0,0,,,0.30788620190594274,0.4282842866672877,,,unfiltered,False
+Discomfort index,2021-07,2021-06-30,164,3,False,0,heat and humidity,peak_discomfort_index,0,0,,,0.06187361391336377,0.7746186381801952,,,unfiltered,False
+Discomfort index,2021-07,2021-06-30,164,3,False,0,heat and humidity,mean_input_discomfort_index,0,0,,,0.08496498789817353,0.7302750828658646,,,unfiltered,False
+Discomfort index,2021-07,2021-06-30,164,3,False,0,night heat,min_temperature,0,0,,,0.17537942506116933,0.5888162697743891,,,unfiltered,False
+Discomfort index,2021-07,2021-06-30,164,3,False,0,night heat,night_cooling_excess,0,0,,,0.4666757650609519,0.24773122269334924,,,unfiltered,False
+Discomfort index,2021-07,2021-06-30,164,3,False,0,moisture,min_humidity,0,0,,,0.5944180624407909,0.16229683446777787,,,unfiltered,False
+Discomfort index,2021-07,2021-06-30,164,3,False,0,moisture,humidity_range,0,0,,,0.6768780246953416,0.10515708032043003,,,unfiltered,False
+Discomfort index,2021-07,2021-06-30,164,3,False,0,variability,prior_power_volatility,0,0,,,0.887576220491836,0.011990688281583228,,,unfiltered,False
+Discomfort index,2021-07,2021-06-30,164,3,False,1,observed demand,power,,,,,0.30788620190594274,0.4282842866672877,0.0,0.4282842866672877,selected_at_step,True
+Discomfort index,2021-07,2021-06-30,164,3,False,2,heat and humidity,peak_discomfort_index,,,,,0.06187361391336377,0.7746186381801952,0.9284418490290376,0.10689406674909355,lower_rank,False
+Discomfort index,2021-07,2021-06-30,164,3,False,2,heat and humidity,mean_input_discomfort_index,,,,,0.08496498789817353,0.7302750828658646,0.7764788302708174,0.28997808715974027,selected_at_step,True
+Discomfort index,2021-07,2021-06-30,164,3,False,3,night heat,min_temperature,,,,,0.17537942506116933,0.5888162697743891,0.999531962995065,0.0005510466214343492,lower_rank,False
+Discomfort index,2021-07,2021-06-30,164,3,False,3,night heat,night_cooling_excess,,,,,0.4666757650609519,0.24773122269334924,0.9869089487769335,0.006443669159254216,lower_rank,False
+Discomfort index,2021-07,2021-06-30,164,3,False,3,moisture,min_humidity,,,,,0.5944180624407909,0.16229683446777787,0.9325456973345905,0.021156775528616056,selected_at_step,True
+Discomfort index,2021-07,2021-06-30,164,3,False,3,moisture,humidity_range,,,,,0.6768780246953416,0.10515708032043003,0.9146424498418829,0.017185736348827512,lower_rank,False
+Discomfort index,2021-07,2021-06-30,164,3,False,3,variability,prior_power_volatility,,,,,0.887576220491836,0.011990688281583228,0.883168464238139,0.00263811286188039,lower_rank,False
+Discomfort index,2021-08,2021-07-31,175,23,False,0,observed demand,power,0,0,,,0.5550077465841342,0.15996681743402597,,,unfiltered,False
+Discomfort index,2021-08,2021-07-31,175,23,False,0,heat and humidity,peak_discomfort_index,0,0,,,0.09424704719842669,0.7148762165783307,,,unfiltered,False
+Discomfort index,2021-08,2021-07-31,175,23,False,0,heat and humidity,mean_input_discomfort_index,0,0,,,0.10619285672048695,0.6951070520764926,,,unfiltered,False
+Discomfort index,2021-08,2021-07-31,175,23,False,0,night heat,min_temperature,0,0,,,0.14374237841757698,0.6343320435765365,,,unfiltered,False
+Discomfort index,2021-08,2021-07-31,175,23,False,0,night heat,night_cooling_excess,0,0,,,0.14013229481551015,0.6493777644910995,,,unfiltered,False
+Discomfort index,2021-08,2021-07-31,175,23,False,0,moisture,min_humidity,0,0,,,0.6325364570493597,0.13265418462552947,,,unfiltered,False
+Discomfort index,2021-08,2021-07-31,175,23,False,0,moisture,humidity_range,0,0,,,0.6612734782493581,0.11491405304666036,,,unfiltered,False
+Discomfort index,2021-08,2021-07-31,175,23,False,0,variability,prior_power_volatility,0,0,,,0.5202937539764172,0.19218208967733397,,,unfiltered,False
+Discomfort index,2021-08,2021-07-31,175,23,False,1,observed demand,power,,,,,0.5550077465841342,0.15996681743402597,0.0,0.15996681743402597,selected_at_step,True
+Discomfort index,2021-08,2021-07-31,175,23,False,2,heat and humidity,peak_discomfort_index,,,,,0.09424704719842669,0.7148762165783307,0.3606873349687568,0.6218741423974355,selected_at_step,True
+Discomfort index,2021-08,2021-07-31,175,23,False,2,heat and humidity,mean_input_discomfort_index,,,,,0.10619285672048695,0.6951070520764926,0.36768556322773494,0.6011336714028407,lower_rank,False
+Discomfort index,2021-08,2021-07-31,175,23,False,3,night heat,min_temperature,,,,,0.14374237841757698,0.6343320435765365,0.9409354073442479,0.07272018019784456,lower_rank,False
+Discomfort index,2021-08,2021-07-31,175,23,False,3,night heat,night_cooling_excess,,,,,0.14013229481551015,0.6493777644910995,0.885492693305377,0.14020240624656402,lower_rank,False
+Discomfort index,2021-08,2021-07-31,175,23,False,3,moisture,min_humidity,,,,,0.6325364570493597,0.13265418462552947,0.3108119411414699,0.11983925144910176,lower_rank,False
+Discomfort index,2021-08,2021-07-31,175,23,False,3,moisture,humidity_range,,,,,0.6612734782493581,0.11491405304666036,0.3100089007123301,0.10387017839327661,lower_rank,False
+Discomfort index,2021-08,2021-07-31,175,23,False,3,variability,prior_power_volatility,,,,,0.5202937539764172,0.19218208967733397,0.23361793580872758,0.18169330244026216,selected_at_step,True
+Discomfort index,2021-09,2021-08-31,191,38,False,0,observed demand,power,0,0,,,0.4831635004049408,0.22250745298154384,,,unfiltered,False
+Discomfort index,2021-09,2021-08-31,191,38,False,0,heat and humidity,peak_discomfort_index,0,0,,,0.11090093431716497,0.6858957847401317,,,unfiltered,False
+Discomfort index,2021-09,2021-08-31,191,38,False,0,heat and humidity,mean_input_discomfort_index,0,0,,,0.1317484064163592,0.6526041011269994,,,unfiltered,False
+Discomfort index,2021-09,2021-08-31,191,38,False,0,night heat,min_temperature,0,0,,,0.16364322472311765,0.6046991477143335,,,unfiltered,False
+Discomfort index,2021-09,2021-08-31,191,38,False,0,night heat,night_cooling_excess,0,0,,,0.1886452954734883,0.5754105748711333,,,unfiltered,False
+Discomfort index,2021-09,2021-08-31,191,38,False,0,moisture,min_humidity,0,0,,,0.5959559430193115,0.16095051663584725,,,unfiltered,False
+Discomfort index,2021-09,2021-08-31,191,38,False,0,moisture,humidity_range,0,0,,,0.6356979556737679,0.13247966298391856,,,unfiltered,False
+Discomfort index,2021-09,2021-08-31,191,38,False,0,variability,prior_power_volatility,0,0,,,0.4254699339741148,0.27823485665818537,,,unfiltered,False
+Discomfort index,2021-09,2021-08-31,191,38,False,1,observed demand,power,,,,,0.4831635004049408,0.22250745298154384,0.0,0.22250745298154384,selected_at_step,True
+Discomfort index,2021-09,2021-08-31,191,38,False,2,heat and humidity,peak_discomfort_index,,,,,0.11090093431716497,0.6858957847401317,0.11327123250817647,0.6770954865905457,selected_at_step,True
+Discomfort index,2021-09,2021-08-31,191,38,False,2,heat and humidity,mean_input_discomfort_index,,,,,0.1317484064163592,0.6526041011269994,0.10484548438625522,0.6454303012109782,lower_rank,False
+Discomfort index,2021-09,2021-08-31,191,38,False,3,night heat,min_temperature,,,,,0.16364322472311765,0.6046991477143335,0.9466075498540463,0.06284888984283703,lower_rank,False
+Discomfort index,2021-09,2021-08-31,191,38,False,3,night heat,night_cooling_excess,,,,,0.1886452954734883,0.5754105748711333,0.8435705794656433,0.1659418946835838,lower_rank,False
+Discomfort index,2021-09,2021-08-31,191,38,False,3,moisture,min_humidity,,,,,0.5959559430193115,0.16095051663584725,0.3387218948373407,0.14248425793822167,lower_rank,False
+Discomfort index,2021-09,2021-08-31,191,38,False,3,moisture,humidity_range,,,,,0.6356979556737679,0.13247966298391856,0.2885068011326689,0.12145256266460965,lower_rank,False
+Discomfort index,2021-09,2021-08-31,191,38,False,3,variability,prior_power_volatility,,,,,0.4254699339741148,0.27823485665818537,0.34506644740776654,0.24510519490633326,selected_at_step,True
+Discomfort index,2021-10,2021-09-30,219,40,False,0,observed demand,power,0,0,,,0.503547144706676,0.20647433817807181,,,unfiltered,False
+Discomfort index,2021-10,2021-09-30,219,40,False,0,heat and humidity,peak_discomfort_index,0,0,,,0.1354716333150855,0.6468949540881281,,,unfiltered,False
+Discomfort index,2021-10,2021-09-30,219,40,False,0,heat and humidity,mean_input_discomfort_index,0,0,,,0.16679023322499664,0.6004642835812823,,,unfiltered,False
+Discomfort index,2021-10,2021-09-30,219,40,False,0,night heat,min_temperature,0,0,,,0.2036322858435119,0.5494935815701605,,,unfiltered,False
+Discomfort index,2021-10,2021-09-30,219,40,False,0,night heat,night_cooling_excess,0,0,,,0.2171286330028015,0.5289581543521059,,,unfiltered,False
+Discomfort index,2021-10,2021-09-30,219,40,False,0,moisture,min_humidity,0,0,,,0.6034209590393352,0.15566660938097332,,,unfiltered,False
+Discomfort index,2021-10,2021-09-30,219,40,False,0,moisture,humidity_range,0,0,,,0.6717252919398984,0.1089880282963972,,,unfiltered,False
+Discomfort index,2021-10,2021-09-30,219,40,False,0,variability,prior_power_volatility,0,0,,,0.43689273002655704,0.26615608074831587,,,unfiltered,False
+Discomfort index,2021-10,2021-09-30,219,40,False,1,observed demand,power,,,,,0.503547144706676,0.20647433817807181,0.0,0.20647433817807181,selected_at_step,True
+Discomfort index,2021-10,2021-09-30,219,40,False,2,heat and humidity,peak_discomfort_index,,,,,0.1354716333150855,0.6468949540881281,0.042546867141348706,0.6457239216164167,selected_at_step,True
+Discomfort index,2021-10,2021-09-30,219,40,False,2,heat and humidity,mean_input_discomfort_index,,,,,0.16679023322499664,0.6004642835812823,0.009409533181063232,0.6004111188851209,lower_rank,False
+Discomfort index,2021-10,2021-09-30,219,40,False,3,night heat,min_temperature,,,,,0.2036322858435119,0.5494935815701605,0.9496617162665124,0.05392874232787862,lower_rank,False
+Discomfort index,2021-10,2021-09-30,219,40,False,3,night heat,night_cooling_excess,,,,,0.2171286330028015,0.5289581543521059,0.8630303769410504,0.13497878461180024,lower_rank,False
+Discomfort index,2021-10,2021-09-30,219,40,False,3,moisture,min_humidity,,,,,0.6034209590393352,0.15566660938097332,0.34787275013163527,0.13682854455252838,lower_rank,False
+Discomfort index,2021-10,2021-09-30,219,40,False,3,moisture,humidity_range,,,,,0.6717252919398984,0.1089880282963972,0.2962350146826963,0.0994237638277265,lower_rank,False
+Discomfort index,2021-10,2021-09-30,219,40,False,3,variability,prior_power_volatility,,,,,0.43689273002655704,0.26615608074831587,0.34616884621080257,0.2342618337011596,selected_at_step,True
+Discomfort index,2021-11,2021-10-31,250,40,False,0,observed demand,power,0,0,,,0.48768196612744763,0.2212727628493738,,,unfiltered,False
+Discomfort index,2021-11,2021-10-31,250,40,False,0,heat and humidity,peak_discomfort_index,0,0,,,0.13145913918382257,0.6530483911442294,,,unfiltered,False
+Discomfort index,2021-11,2021-10-31,250,40,False,0,heat and humidity,mean_input_discomfort_index,0,0,,,0.16188525619105687,0.6073207421566634,,,unfiltered,False
+Discomfort index,2021-11,2021-10-31,250,40,False,0,night heat,min_temperature,0,0,,,0.19999234738440652,0.5539537012301753,,,unfiltered,False
+Discomfort index,2021-11,2021-10-31,250,40,False,0,night heat,night_cooling_excess,0,0,,,0.20124348783647417,0.5523658508716764,,,unfiltered,False
+Discomfort index,2021-11,2021-10-31,250,40,False,0,moisture,min_humidity,0,0,,,0.6066047719118519,0.15339267296657122,,,unfiltered,False
+Discomfort index,2021-11,2021-10-31,250,40,False,0,moisture,humidity_range,0,0,,,0.6736989634367944,0.10777958923944342,,,unfiltered,False
+Discomfort index,2021-11,2021-10-31,250,40,False,0,variability,prior_power_volatility,0,0,,,0.4100270711721846,0.2926597942595235,,,unfiltered,False
+Discomfort index,2021-11,2021-10-31,250,40,False,1,observed demand,power,,,,,0.48768196612744763,0.2212727628493738,0.0,0.2212727628493738,selected_at_step,True
+Discomfort index,2021-11,2021-10-31,250,40,False,2,heat and humidity,peak_discomfort_index,,,,,0.13145913918382257,0.6530483911442294,0.04870278237885131,0.6514993858218505,selected_at_step,True
+Discomfort index,2021-11,2021-10-31,250,40,False,2,heat and humidity,mean_input_discomfort_index,,,,,0.16188525619105687,0.6073207421566634,0.017699340267082402,0.6071304888247886,lower_rank,False
+Discomfort index,2021-11,2021-10-31,250,40,False,3,night heat,min_temperature,,,,,0.19999234738440652,0.5539537012301753,0.9459673784562622,0.05824586015127181,lower_rank,False
+Discomfort index,2021-11,2021-10-31,250,40,False,3,night heat,night_cooling_excess,,,,,0.20124348783647417,0.5523658508716764,0.8630303769410504,0.14095192710100804,lower_rank,False
+Discomfort index,2021-11,2021-10-31,250,40,False,3,moisture,min_humidity,,,,,0.6066047719118519,0.15339267296657122,0.35720899693759606,0.1338200336498913,lower_rank,False
+Discomfort index,2021-11,2021-10-31,250,40,False,3,moisture,humidity_range,,,,,0.6736989634367944,0.10777958923944342,0.2962350146826963,0.09832137156247671,lower_rank,False
+Discomfort index,2021-11,2021-10-31,250,40,False,3,variability,prior_power_volatility,,,,,0.4100270711721846,0.2926597942595235,0.34616884621080257,0.2575895311543578,selected_at_step,True
+Discomfort index,2021-12,2021-11-30,280,40,False,0,observed demand,power,0,0,,,0.47050540509933647,0.23647912959000694,,,unfiltered,False
+Discomfort index,2021-12,2021-11-30,280,40,False,0,heat and humidity,peak_discomfort_index,0,0,,,0.11641435880968276,0.6769721952520209,,,unfiltered,False
+Discomfort index,2021-12,2021-11-30,280,40,False,0,heat and humidity,mean_input_discomfort_index,0,0,,,0.14300948173215833,0.6352492000012845,,,unfiltered,False
+Discomfort index,2021-12,2021-11-30,280,40,False,0,night heat,min_temperature,0,0,,,0.17931043292294602,0.5819665817413991,,,unfiltered,False
+Discomfort index,2021-12,2021-11-30,280,40,False,0,night heat,night_cooling_excess,0,0,,,0.1860198463939582,0.5753078993393141,,,unfiltered,False
+Discomfort index,2021-12,2021-11-30,280,40,False,0,moisture,min_humidity,0,0,,,0.617110295877932,0.14579426634746295,,,unfiltered,False
+Discomfort index,2021-12,2021-11-30,280,40,False,0,moisture,humidity_range,0,0,,,0.6781043156078226,0.10500453705015822,,,unfiltered,False
+Discomfort index,2021-12,2021-11-30,280,40,False,0,variability,prior_power_volatility,0,0,,,0.39247759686328676,0.3109615382651997,,,unfiltered,False
+Discomfort index,2021-12,2021-11-30,280,40,False,1,observed demand,power,,,,,0.47050540509933647,0.23647912959000694,0.0,0.23647912959000694,selected_at_step,True
+Discomfort index,2021-12,2021-11-30,280,40,False,2,heat and humidity,peak_discomfort_index,,,,,0.11641435880968276,0.6769721952520209,0.02845549043509374,0.6764240407543352,selected_at_step,True
+Discomfort index,2021-12,2021-11-30,280,40,False,2,heat and humidity,mean_input_discomfort_index,,,,,0.14300948173215833,0.6352492000012845,0.036435177319990665,0.6344058926198386,lower_rank,False
+Discomfort index,2021-12,2021-11-30,280,40,False,3,night heat,min_temperature,,,,,0.17931043292294602,0.5819665817413991,0.9453497055303547,0.06187115690908913,lower_rank,False
+Discomfort index,2021-12,2021-11-30,280,40,False,3,night heat,night_cooling_excess,,,,,0.1860198463939582,0.5753078993393141,0.8630303769410504,0.14680624618690952,lower_rank,False
+Discomfort index,2021-12,2021-11-30,280,40,False,3,moisture,min_humidity,,,,,0.617110295877932,0.14579426634746295,0.3181482309218152,0.1310372190189278,lower_rank,False
+Discomfort index,2021-12,2021-11-30,280,40,False,3,moisture,humidity_range,,,,,0.6781043156078226,0.10500453705015822,0.2962350146826963,0.09578984458846108,lower_rank,False
+Discomfort index,2021-12,2021-11-30,280,40,False,3,variability,prior_power_volatility,,,,,0.39247759686328676,0.3109615382651997,0.34616884621080257,0.27369812464823773,selected_at_step,True
+Discomfort index,final_refit,2021-12-31,311,40,False,0,observed demand,power,0,0,,,0.4598132475022725,0.24715037014347863,,,unfiltered,False
+Discomfort index,final_refit,2021-12-31,311,40,False,0,heat and humidity,peak_discomfort_index,0,0,,,0.10527373549986718,0.6953477667353738,,,unfiltered,False
+Discomfort index,final_refit,2021-12-31,311,40,False,0,heat and humidity,mean_input_discomfort_index,0,0,,,0.1287523324301929,0.657349960097948,,,unfiltered,False
+Discomfort index,final_refit,2021-12-31,311,40,False,0,night heat,min_temperature,0,0,,,0.161786139666388,0.6072140858069053,,,unfiltered,False
+Discomfort index,final_refit,2021-12-31,311,40,False,0,night heat,night_cooling_excess,0,0,,,0.17290890071256615,0.5954353848231164,,,unfiltered,False
+Discomfort index,final_refit,2021-12-31,311,40,False,0,moisture,min_humidity,0,0,,,0.6214937322131524,0.14261432092655268,,,unfiltered,False
+Discomfort index,final_refit,2021-12-31,311,40,False,0,moisture,humidity_range,0,0,,,0.6824899552258927,0.10230833805620698,,,unfiltered,False
+Discomfort index,final_refit,2021-12-31,311,40,False,0,variability,prior_power_volatility,0,0,,,0.37564367480571736,0.32785094866260023,,,unfiltered,False
+Discomfort index,final_refit,2021-12-31,311,40,False,1,observed demand,power,,,,,0.4598132475022725,0.24715037014347863,0.0,0.24715037014347863,selected_at_step,True
+Discomfort index,final_refit,2021-12-31,311,40,False,2,heat and humidity,peak_discomfort_index,,,,,0.10527373549986718,0.6953477667353738,0.02845549043509374,0.6947847332630023,selected_at_step,True
+Discomfort index,final_refit,2021-12-31,311,40,False,2,heat and humidity,mean_input_discomfort_index,,,,,0.1287523324301929,0.657349960097948,0.04581534279576584,0.6559701525332126,lower_rank,False
+Discomfort index,final_refit,2021-12-31,311,40,False,3,night heat,min_temperature,,,,,0.161786139666388,0.6072140858069053,0.9532045436637364,0.05550003412666073,lower_rank,False
+Discomfort index,final_refit,2021-12-31,311,40,False,3,night heat,night_cooling_excess,,,,,0.17290890071256615,0.5954353848231164,0.8630303769410504,0.15194234911970755,lower_rank,False
+Discomfort index,final_refit,2021-12-31,311,40,False,3,moisture,min_humidity,,,,,0.6214937322131524,0.14261432092655268,0.3150023710903271,0.1284632018964085,lower_rank,False
+Discomfort index,final_refit,2021-12-31,311,40,False,3,moisture,humidity_range,,,,,0.6824899552258927,0.10230833805620698,0.2962350146826963,0.0933302510331199,lower_rank,False
+Discomfort index,final_refit,2021-12-31,311,40,False,3,variability,prior_power_volatility,,,,,0.37564367480571736,0.32785094866260023,0.34616884621080257,0.288563628523642,selected_at_step,True
+Time-series trend,2021-07,2021-06-30,164,3,False,0,deviation from baseline,same_weekday_residual,0,0,,,0.27675680946410275,0.4626531191317842,,,unfiltered,False
+Time-series trend,2021-07,2021-06-30,164,3,False,0,deviation from baseline,recent_median_residual,0,0,,,0.2997957202900209,0.4359792468081565,,,unfiltered,False
+Time-series trend,2021-07,2021-06-30,164,3,False,0,deviation from baseline,scaled_median_residual,0,0,,,0.39767672072554183,0.30229261641124916,,,unfiltered,False
+Time-series trend,2021-07,2021-06-30,164,3,False,0,deviation from baseline,trend_residual_7d,0,0,,,0.2712472381741746,0.46731687140306577,,,unfiltered,False
+Time-series trend,2021-07,2021-06-30,164,3,False,0,deviation from baseline,moving_mean_residual_7d,0,0,,,0.07775586454756855,0.7431237267473099,,,unfiltered,False
+Time-series trend,2021-07,2021-06-30,164,3,False,0,deviation from baseline,trend_residual_14d,0,0,,,0.2535413401898142,0.4896656663702844,,,unfiltered,False
+Time-series trend,2021-07,2021-06-30,164,3,False,0,deviation from baseline,moving_mean_residual_14d,0,0,,,0.23505687068398073,0.5128832316837728,,,unfiltered,False
+Time-series trend,2021-07,2021-06-30,164,3,False,0,recent demand level,trend_level_7d,0,0,,,0.41700574759078557,0.2997969928501316,,,unfiltered,False
+Time-series trend,2021-07,2021-06-30,164,3,False,0,recent demand level,moving_mean_7d,0,0,,,0.3438357564985204,0.38493733697429644,,,unfiltered,False
+Time-series trend,2021-07,2021-06-30,164,3,False,0,recent demand level,trend_level_14d,0,0,,,0.44361415793903314,0.27585762240699063,,,unfiltered,False
+Time-series trend,2021-07,2021-06-30,164,3,False,0,recent demand level,moving_mean_14d,0,0,,,0.21750276663664203,0.5347225376570869,,,unfiltered,False
+Time-series trend,2021-07,2021-06-30,164,3,False,0,variability,prior_power_volatility,0,0,,,0.887576220491836,0.011990688281583228,,,unfiltered,False
+Time-series trend,2021-07,2021-06-30,164,3,False,0,heat and humidity,peak_discomfort_index,0,0,,,0.06187361391336377,0.7746186381801952,,,unfiltered,False
+Time-series trend,2021-07,2021-06-30,164,3,False,0,heat and humidity,mean_input_discomfort_index,0,0,,,0.08496498789817353,0.7302750828658646,,,unfiltered,False
+Time-series trend,2021-07,2021-06-30,164,3,False,1,deviation from baseline,same_weekday_residual,,,,,0.27675680946410275,0.4626531191317842,0.0,0.4626531191317842,lower_rank,False
+Time-series trend,2021-07,2021-06-30,164,3,False,1,deviation from baseline,recent_median_residual,,,,,0.2997957202900209,0.4359792468081565,0.0,0.4359792468081565,lower_rank,False
+Time-series trend,2021-07,2021-06-30,164,3,False,1,deviation from baseline,scaled_median_residual,,,,,0.39767672072554183,0.30229261641124916,0.0,0.30229261641124916,lower_rank,False
+Time-series trend,2021-07,2021-06-30,164,3,False,1,deviation from baseline,trend_residual_7d,,,,,0.2712472381741746,0.46731687140306577,0.0,0.46731687140306577,lower_rank,False
+Time-series trend,2021-07,2021-06-30,164,3,False,1,deviation from baseline,moving_mean_residual_7d,,,,,0.07775586454756855,0.7431237267473099,0.0,0.7431237267473099,selected_at_step,True
+Time-series trend,2021-07,2021-06-30,164,3,False,1,deviation from baseline,trend_residual_14d,,,,,0.2535413401898142,0.4896656663702844,0.0,0.4896656663702844,lower_rank,False
+Time-series trend,2021-07,2021-06-30,164,3,False,1,deviation from baseline,moving_mean_residual_14d,,,,,0.23505687068398073,0.5128832316837728,0.0,0.5128832316837728,lower_rank,False
+Time-series trend,2021-07,2021-06-30,164,3,False,2,recent demand level,trend_level_7d,,,,,0.41700574759078557,0.2997969928501316,0.6666843987541167,0.16654679678714956,lower_rank,False
+Time-series trend,2021-07,2021-06-30,164,3,False,2,recent demand level,moving_mean_7d,,,,,0.3438357564985204,0.38493733697429644,0.46106324271629273,0.3031076220304359,lower_rank,False
+Time-series trend,2021-07,2021-06-30,164,3,False,2,recent demand level,trend_level_14d,,,,,0.44361415793903314,0.27585762240699063,0.6732431188979843,0.1508234179359923,lower_rank,False
+Time-series trend,2021-07,2021-06-30,164,3,False,2,recent demand level,moving_mean_14d,,,,,0.21750276663664203,0.5347225376570869,0.9395991551118075,0.06264457816201642,lower_rank,False
+Time-series trend,2021-07,2021-06-30,164,3,False,2,variability,prior_power_volatility,,,,,0.887576220491836,0.011990688281583228,0.8003249628078418,0.004310412070772266,lower_rank,False
+Time-series trend,2021-07,2021-06-30,164,3,False,2,heat and humidity,peak_discomfort_index,,,,,0.06187361391336377,0.7746186381801952,0.5832487673667305,0.5111095479182474,lower_rank,False
+Time-series trend,2021-07,2021-06-30,164,3,False,2,heat and humidity,mean_input_discomfort_index,,,,,0.08496498789817353,0.7302750828658646,0.42559156042771923,0.5980016889037075,selected_at_step,True
+Time-series trend,2021-07,2021-06-30,164,3,False,3,recent demand level,trend_level_7d,,,,,0.41700574759078557,0.2997969928501316,0.6666843987541167,0.16654679678714956,lower_rank,False
+Time-series trend,2021-07,2021-06-30,164,3,False,3,recent demand level,moving_mean_7d,,,,,0.3438357564985204,0.38493733697429644,0.6334035824679567,0.23050043954731944,selected_at_step,True
+Time-series trend,2021-07,2021-06-30,164,3,False,3,recent demand level,trend_level_14d,,,,,0.44361415793903314,0.27585762240699063,0.6732431188979843,0.1508234179359923,lower_rank,False
+Time-series trend,2021-07,2021-06-30,164,3,False,3,recent demand level,moving_mean_14d,,,,,0.21750276663664203,0.5347225376570869,0.9395991551118075,0.06264457816201642,lower_rank,False
+Time-series trend,2021-07,2021-06-30,164,3,False,3,variability,prior_power_volatility,,,,,0.887576220491836,0.011990688281583228,0.883168464238139,0.00263811286188039,lower_rank,False
+Time-series trend,2021-08,2021-07-31,175,23,False,0,deviation from baseline,same_weekday_residual,0,0,,,0.7314834773709737,0.06951067905821773,,,unfiltered,False
+Time-series trend,2021-08,2021-07-31,175,23,False,0,deviation from baseline,recent_median_residual,0,0,,,0.7045430176144644,0.07058345565256263,,,unfiltered,False
+Time-series trend,2021-08,2021-07-31,175,23,False,0,deviation from baseline,scaled_median_residual,0,0,,,0.7441015929519805,0.0535380446243513,,,unfiltered,False
+Time-series trend,2021-08,2021-07-31,175,23,False,0,deviation from baseline,trend_residual_7d,0,0,,,0.6974615519839871,0.07606072723515145,,,unfiltered,False
+Time-series trend,2021-08,2021-07-31,175,23,False,0,deviation from baseline,moving_mean_residual_7d,0,0,,,0.7242789720822022,0.06105018440831367,,,unfiltered,False
+Time-series trend,2021-08,2021-07-31,175,23,False,0,deviation from baseline,trend_residual_14d,0,0,,,0.7398311403913793,0.05677754369061394,,,unfiltered,False
+Time-series trend,2021-08,2021-07-31,175,23,False,0,deviation from baseline,moving_mean_residual_14d,0,0,,,0.7079409141610218,0.07066915569273724,,,unfiltered,False
+Time-series trend,2021-08,2021-07-31,175,23,False,0,recent demand level,trend_level_7d,0,0,,,0.8535619572223511,0.01991973145777426,,,unfiltered,False
+Time-series trend,2021-08,2021-07-31,175,23,False,0,recent demand level,moving_mean_7d,0,0,,,0.6844448380141483,0.07933665244754307,,,unfiltered,False
+Time-series trend,2021-08,2021-07-31,175,23,False,0,recent demand level,trend_level_14d,0,0,,,0.7068368828084646,0.06829287083178315,,,unfiltered,False
+Time-series trend,2021-08,2021-07-31,175,23,False,0,recent demand level,moving_mean_14d,0,0,,,0.6813786065432177,0.08118563326926953,,,unfiltered,False
+Time-series trend,2021-08,2021-07-31,175,23,False,0,variability,prior_power_volatility,0,0,,,0.5202937539764172,0.19218208967733397,,,unfiltered,False
+Time-series trend,2021-08,2021-07-31,175,23,False,0,heat and humidity,peak_discomfort_index,0,0,,,0.09424704719842669,0.7148762165783307,,,unfiltered,False
+Time-series trend,2021-08,2021-07-31,175,23,False,0,heat and humidity,mean_input_discomfort_index,0,0,,,0.10619285672048695,0.6951070520764926,,,unfiltered,False
+Time-series trend,2021-08,2021-07-31,175,23,False,1,deviation from baseline,same_weekday_residual,,,,,0.7314834773709737,0.06951067905821773,0.0,0.06951067905821773,lower_rank,False
+Time-series trend,2021-08,2021-07-31,175,23,False,1,deviation from baseline,recent_median_residual,,,,,0.7045430176144644,0.07058345565256263,0.0,0.07058345565256263,lower_rank,False
+Time-series trend,2021-08,2021-07-31,175,23,False,1,deviation from baseline,scaled_median_residual,,,,,0.7441015929519805,0.0535380446243513,0.0,0.0535380446243513,lower_rank,False
+Time-series trend,2021-08,2021-07-31,175,23,False,1,deviation from baseline,trend_residual_7d,,,,,0.6974615519839871,0.07606072723515145,0.0,0.07606072723515145,selected_at_step,True
+Time-series trend,2021-08,2021-07-31,175,23,False,1,deviation from baseline,moving_mean_residual_7d,,,,,0.7242789720822022,0.06105018440831367,0.0,0.06105018440831367,lower_rank,False
+Time-series trend,2021-08,2021-07-31,175,23,False,1,deviation from baseline,trend_residual_14d,,,,,0.7398311403913793,0.05677754369061394,0.0,0.05677754369061394,lower_rank,False
+Time-series trend,2021-08,2021-07-31,175,23,False,1,deviation from baseline,moving_mean_residual_14d,,,,,0.7079409141610218,0.07066915569273724,0.0,0.07066915569273724,lower_rank,False
+Time-series trend,2021-08,2021-07-31,175,23,False,2,recent demand level,trend_level_7d,,,,,0.8535619572223511,0.01991973145777426,0.608694195317363,0.012539299176596647,lower_rank,False
+Time-series trend,2021-08,2021-07-31,175,23,False,2,recent demand level,moving_mean_7d,,,,,0.6844448380141483,0.07933665244754307,0.24525675446029882,0.0745644833349841,lower_rank,False
+Time-series trend,2021-08,2021-07-31,175,23,False,2,recent demand level,trend_level_14d,,,,,0.7068368828084646,0.06829287083178315,0.3940940487734447,0.057686296917017724,lower_rank,False
+Time-series trend,2021-08,2021-07-31,175,23,False,2,recent demand level,moving_mean_14d,,,,,0.6813786065432177,0.08118563326926953,0.3726068311343729,0.06991415681718142,lower_rank,False
+Time-series trend,2021-08,2021-07-31,175,23,False,2,variability,prior_power_volatility,,,,,0.5202937539764172,0.19218208967733397,0.1319793016261185,0.18883455901864174,lower_rank,False
+Time-series trend,2021-08,2021-07-31,175,23,False,2,heat and humidity,peak_discomfort_index,,,,,0.09424704719842669,0.7148762165783307,0.19054436771558808,0.6889210942136246,selected_at_step,True
+Time-series trend,2021-08,2021-07-31,175,23,False,2,heat and humidity,mean_input_discomfort_index,,,,,0.10619285672048695,0.6951070520764926,0.28467091915838677,0.638777291951331,lower_rank,False
+Time-series trend,2021-08,2021-07-31,175,23,False,3,recent demand level,trend_level_7d,,,,,0.8535619572223511,0.01991973145777426,0.608694195317363,0.012539299176596647,lower_rank,False
+Time-series trend,2021-08,2021-07-31,175,23,False,3,recent demand level,moving_mean_7d,,,,,0.6844448380141483,0.07933665244754307,0.586055459570534,0.052087606326985766,lower_rank,False
+Time-series trend,2021-08,2021-07-31,175,23,False,3,recent demand level,trend_level_14d,,,,,0.7068368828084646,0.06829287083178315,0.4708282891102725,0.05315375654509458,lower_rank,False
+Time-series trend,2021-08,2021-07-31,175,23,False,3,recent demand level,moving_mean_14d,,,,,0.6813786065432177,0.08118563326926953,0.7392544699094686,0.03681791433894657,lower_rank,False
+Time-series trend,2021-08,2021-07-31,175,23,False,3,variability,prior_power_volatility,,,,,0.5202937539764172,0.19218208967733397,0.23361793580872758,0.18169330244026216,selected_at_step,True
+Time-series trend,2021-09,2021-08-31,191,38,False,0,deviation from baseline,same_weekday_residual,0,0,,,0.664923694545214,0.10288755336721556,,,unfiltered,False
+Time-series trend,2021-09,2021-08-31,191,38,False,0,deviation from baseline,recent_median_residual,0,0,,,0.7607178381615467,0.05335251704350508,,,unfiltered,False
+Time-series trend,2021-09,2021-08-31,191,38,False,0,deviation from baseline,scaled_median_residual,0,0,,,0.8079528499543677,0.029907188834298437,,,unfiltered,False
+Time-series trend,2021-09,2021-08-31,191,38,False,0,deviation from baseline,trend_residual_7d,0,0,,,0.8780500229692374,0.013033787883770964,,,unfiltered,False
+Time-series trend,2021-09,2021-08-31,191,38,False,0,deviation from baseline,moving_mean_residual_7d,0,0,,,0.7738921294069867,0.04779725599255369,,,unfiltered,False
+Time-series trend,2021-09,2021-08-31,191,38,False,0,deviation from baseline,trend_residual_14d,0,0,,,0.8664665418925626,0.018574986261290505,,,unfiltered,False
+Time-series trend,2021-09,2021-08-31,191,38,False,0,deviation from baseline,moving_mean_residual_14d,0,0,,,0.6885132176575198,0.08868336062487647,,,unfiltered,False
+Time-series trend,2021-09,2021-08-31,191,38,False,0,recent demand level,trend_level_7d,0,0,,,0.5512959813994636,0.1882726957566352,,,unfiltered,False
+Time-series trend,2021-09,2021-08-31,191,38,False,0,recent demand level,moving_mean_7d,0,0,,,0.5412959310025262,0.18738125742836853,,,unfiltered,False
+Time-series trend,2021-09,2021-08-31,191,38,False,0,recent demand level,trend_level_14d,0,0,,,0.4940469287246543,0.2332710294937389,,,unfiltered,False
+Time-series trend,2021-09,2021-08-31,191,38,False,0,recent demand level,moving_mean_14d,0,0,,,0.6076975114389696,0.13098811284596756,,,unfiltered,False
+Time-series trend,2021-09,2021-08-31,191,38,False,0,variability,prior_power_volatility,0,0,,,0.4254699339741148,0.27823485665818537,,,unfiltered,False
+Time-series trend,2021-09,2021-08-31,191,38,False,0,heat and humidity,peak_discomfort_index,0,0,,,0.11090093431716497,0.6858957847401317,,,unfiltered,False
+Time-series trend,2021-09,2021-08-31,191,38,False,0,heat and humidity,mean_input_discomfort_index,0,0,,,0.1317484064163592,0.6526041011269994,,,unfiltered,False
+Time-series trend,2021-09,2021-08-31,191,38,False,1,deviation from baseline,same_weekday_residual,,,,,0.664923694545214,0.10288755336721556,0.0,0.10288755336721556,selected_at_step,True
+Time-series trend,2021-09,2021-08-31,191,38,False,1,deviation from baseline,recent_median_residual,,,,,0.7607178381615467,0.05335251704350508,0.0,0.05335251704350508,lower_rank,False
+Time-series trend,2021-09,2021-08-31,191,38,False,1,deviation from baseline,scaled_median_residual,,,,,0.8079528499543677,0.029907188834298437,0.0,0.029907188834298437,lower_rank,False
+Time-series trend,2021-09,2021-08-31,191,38,False,1,deviation from baseline,trend_residual_7d,,,,,0.8780500229692374,0.013033787883770964,0.0,0.013033787883770964,lower_rank,False
+Time-series trend,2021-09,2021-08-31,191,38,False,1,deviation from baseline,moving_mean_residual_7d,,,,,0.7738921294069867,0.04779725599255369,0.0,0.04779725599255369,lower_rank,False
+Time-series trend,2021-09,2021-08-31,191,38,False,1,deviation from baseline,trend_residual_14d,,,,,0.8664665418925626,0.018574986261290505,0.0,0.018574986261290505,lower_rank,False
+Time-series trend,2021-09,2021-08-31,191,38,False,1,deviation from baseline,moving_mean_residual_14d,,,,,0.6885132176575198,0.08868336062487647,0.0,0.08868336062487647,lower_rank,False
+Time-series trend,2021-09,2021-08-31,191,38,False,2,recent demand level,trend_level_7d,,,,,0.5512959813994636,0.1882726957566352,0.4236638734789979,0.15447942669544398,lower_rank,False
+Time-series trend,2021-09,2021-08-31,191,38,False,2,recent demand level,moving_mean_7d,,,,,0.5412959310025262,0.18738125742836853,0.1840473290528505,0.18103401352063586,lower_rank,False
+Time-series trend,2021-09,2021-08-31,191,38,False,2,recent demand level,trend_level_14d,,,,,0.4940469287246543,0.2332710294937389,0.23185765547376253,0.22073085192807737,lower_rank,False
+Time-series trend,2021-09,2021-08-31,191,38,False,2,recent demand level,moving_mean_14d,,,,,0.6076975114389696,0.13098811284596756,0.22764922343829905,0.12419976275774632,lower_rank,False
+Time-series trend,2021-09,2021-08-31,191,38,False,2,variability,prior_power_volatility,,,,,0.4254699339741148,0.27823485665818537,0.1173637320088068,0.2744023814105891,lower_rank,False
+Time-series trend,2021-09,2021-08-31,191,38,False,2,heat and humidity,peak_discomfort_index,,,,,0.11090093431716497,0.6858957847401317,0.052983633816217346,0.6839702931997038,selected_at_step,True
+Time-series trend,2021-09,2021-08-31,191,38,False,2,heat and humidity,mean_input_discomfort_index,,,,,0.1317484064163592,0.6526041011269994,0.052682194521530515,0.6507928548165218,lower_rank,False
+Time-series trend,2021-09,2021-08-31,191,38,False,3,recent demand level,trend_level_7d,,,,,0.5512959813994636,0.1882726957566352,0.4236638734789979,0.15447942669544398,lower_rank,False
+Time-series trend,2021-09,2021-08-31,191,38,False,3,recent demand level,moving_mean_7d,,,,,0.5412959310025262,0.18738125742836853,0.18941706113291737,0.18065823845054102,lower_rank,False
+Time-series trend,2021-09,2021-08-31,191,38,False,3,recent demand level,trend_level_14d,,,,,0.4940469287246543,0.2332710294937389,0.23185765547376253,0.22073085192807737,lower_rank,False
+Time-series trend,2021-09,2021-08-31,191,38,False,3,recent demand level,moving_mean_14d,,,,,0.6076975114389696,0.13098811284596756,0.22764922343829905,0.12419976275774632,lower_rank,False
+Time-series trend,2021-09,2021-08-31,191,38,False,3,variability,prior_power_volatility,,,,,0.4254699339741148,0.27823485665818537,0.1173637320088068,0.2744023814105891,selected_at_step,True
+Time-series trend,2021-10,2021-09-30,219,40,False,0,deviation from baseline,same_weekday_residual,0,0,,,0.6740591011671271,0.09621116425335352,,,unfiltered,False
+Time-series trend,2021-10,2021-09-30,219,40,False,0,deviation from baseline,recent_median_residual,0,0,,,0.7634552934375742,0.05137242278830634,,,unfiltered,False
+Time-series trend,2021-10,2021-09-30,219,40,False,0,deviation from baseline,scaled_median_residual,0,0,,,0.8053082056231085,0.0308371216676121,,,unfiltered,False
+Time-series trend,2021-10,2021-09-30,219,40,False,0,deviation from baseline,trend_residual_7d,0,0,,,0.8935698853518177,0.009706825727281543,,,unfiltered,False
+Time-series trend,2021-10,2021-09-30,219,40,False,0,deviation from baseline,moving_mean_residual_7d,0,0,,,0.7762514877208294,0.04555412839542472,,,unfiltered,False
+Time-series trend,2021-10,2021-09-30,219,40,False,0,deviation from baseline,trend_residual_14d,0,0,,,0.8697399717760226,0.01753099884805498,,,unfiltered,False
+Time-series trend,2021-10,2021-09-30,219,40,False,0,deviation from baseline,moving_mean_residual_14d,0,0,,,0.7036512439733773,0.07954178810397627,,,unfiltered,False
+Time-series trend,2021-10,2021-09-30,219,40,False,0,recent demand level,trend_level_7d,0,0,,,0.5667812403810139,0.17606031722435023,,,unfiltered,False
+Time-series trend,2021-10,2021-09-30,219,40,False,0,recent demand level,moving_mean_7d,0,0,,,0.5634930454509806,0.17369668322804566,,,unfiltered,False
+Time-series trend,2021-10,2021-09-30,219,40,False,0,recent demand level,trend_level_14d,0,0,,,0.5083008508648252,0.22388774434225445,,,unfiltered,False
+Time-series trend,2021-10,2021-09-30,219,40,False,0,recent demand level,moving_mean_14d,0,0,,,0.6306128765235621,0.1169366699001616,,,unfiltered,False
+Time-series trend,2021-10,2021-09-30,219,40,False,0,variability,prior_power_volatility,0,0,,,0.43689273002655704,0.26615608074831587,,,unfiltered,False
+Time-series trend,2021-10,2021-09-30,219,40,False,0,heat and humidity,peak_discomfort_index,0,0,,,0.1354716333150855,0.6468949540881281,,,unfiltered,False
+Time-series trend,2021-10,2021-09-30,219,40,False,0,heat and humidity,mean_input_discomfort_index,0,0,,,0.16679023322499664,0.6004642835812823,,,unfiltered,False
+Time-series trend,2021-10,2021-09-30,219,40,False,1,deviation from baseline,same_weekday_residual,,,,,0.6740591011671271,0.09621116425335352,0.0,0.09621116425335352,selected_at_step,True
+Time-series trend,2021-10,2021-09-30,219,40,False,1,deviation from baseline,recent_median_residual,,,,,0.7634552934375742,0.05137242278830634,0.0,0.05137242278830634,lower_rank,False
+Time-series trend,2021-10,2021-09-30,219,40,False,1,deviation from baseline,scaled_median_residual,,,,,0.8053082056231085,0.0308371216676121,0.0,0.0308371216676121,lower_rank,False
+Time-series trend,2021-10,2021-09-30,219,40,False,1,deviation from baseline,trend_residual_7d,,,,,0.8935698853518177,0.009706825727281543,0.0,0.009706825727281543,lower_rank,False
+Time-series trend,2021-10,2021-09-30,219,40,False,1,deviation from baseline,moving_mean_residual_7d,,,,,0.7762514877208294,0.04555412839542472,0.0,0.04555412839542472,lower_rank,False
+Time-series trend,2021-10,2021-09-30,219,40,False,1,deviation from baseline,trend_residual_14d,,,,,0.8697399717760226,0.01753099884805498,0.0,0.01753099884805498,lower_rank,False
+Time-series trend,2021-10,2021-09-30,219,40,False,1,deviation from baseline,moving_mean_residual_14d,,,,,0.7036512439733773,0.07954178810397627,0.0,0.07954178810397627,lower_rank,False
+Time-series trend,2021-10,2021-09-30,219,40,False,2,recent demand level,trend_level_7d,,,,,0.5667812403810139,0.17606031722435023,0.42932352873007396,0.14360910978389485,lower_rank,False
+Time-series trend,2021-10,2021-09-30,219,40,False,2,recent demand level,moving_mean_7d,,,,,0.5634930454509806,0.17369668322804566,0.22019716746023427,0.1652746881804398,lower_rank,False
+Time-series trend,2021-10,2021-09-30,219,40,False,2,recent demand level,trend_level_14d,,,,,0.5083008508648252,0.22388774434225445,0.2563278669671839,0.2091774294992237,lower_rank,False
+Time-series trend,2021-10,2021-09-30,219,40,False,2,recent demand level,moving_mean_14d,,,,,0.6306128765235621,0.1169366699001616,0.2832925485068384,0.10755195627567962,lower_rank,False
+Time-series trend,2021-10,2021-09-30,219,40,False,2,variability,prior_power_volatility,,,,,0.43689273002655704,0.26615608074831587,0.19852774588599684,0.2556660003704538,lower_rank,False
+Time-series trend,2021-10,2021-09-30,219,40,False,2,heat and humidity,peak_discomfort_index,,,,,0.1354716333150855,0.6468949540881281,0.06447249342943719,0.6442060042740944,selected_at_step,True
+Time-series trend,2021-10,2021-09-30,219,40,False,2,heat and humidity,mean_input_discomfort_index,,,,,0.16679023322499664,0.6004642835812823,0.058265339808122645,0.598425797514475,lower_rank,False
+Time-series trend,2021-10,2021-09-30,219,40,False,3,recent demand level,trend_level_7d,,,,,0.5667812403810139,0.17606031722435023,0.42932352873007396,0.14360910978389485,lower_rank,False
+Time-series trend,2021-10,2021-09-30,219,40,False,3,recent demand level,moving_mean_7d,,,,,0.5634930454509806,0.17369668322804566,0.22019716746023427,0.1652746881804398,lower_rank,False
+Time-series trend,2021-10,2021-09-30,219,40,False,3,recent demand level,trend_level_14d,,,,,0.5083008508648252,0.22388774434225445,0.2563278669671839,0.2091774294992237,lower_rank,False
+Time-series trend,2021-10,2021-09-30,219,40,False,3,recent demand level,moving_mean_14d,,,,,0.6306128765235621,0.1169366699001616,0.2832925485068384,0.10755195627567962,lower_rank,False
+Time-series trend,2021-10,2021-09-30,219,40,False,3,variability,prior_power_volatility,,,,,0.43689273002655704,0.26615608074831587,0.19852774588599684,0.2556660003704538,selected_at_step,True
+Time-series trend,2021-11,2021-10-31,250,40,False,0,deviation from baseline,same_weekday_residual,0,0,,,0.6647105362943403,0.10251675011194072,,,unfiltered,False
+Time-series trend,2021-11,2021-10-31,250,40,False,0,deviation from baseline,recent_median_residual,0,0,,,0.7561113856145687,0.05533555348676544,,,unfiltered,False
+Time-series trend,2021-11,2021-10-31,250,40,False,0,deviation from baseline,scaled_median_residual,0,0,,,0.8025269046248524,0.03208750733364296,,,unfiltered,False
+Time-series trend,2021-11,2021-10-31,250,40,False,0,deviation from baseline,trend_residual_7d,0,0,,,0.8892304690333932,0.011320559834962274,,,unfiltered,False
+Time-series trend,2021-11,2021-10-31,250,40,False,0,deviation from baseline,moving_mean_residual_7d,0,0,,,0.7685941755923389,0.04935809808795533,,,unfiltered,False
+Time-series trend,2021-11,2021-10-31,250,40,False,0,deviation from baseline,trend_residual_14d,0,0,,,0.863691944318359,0.019238452337235312,,,unfiltered,False
+Time-series trend,2021-11,2021-10-31,250,40,False,0,deviation from baseline,moving_mean_residual_14d,0,0,,,0.6942290085424063,0.08535335633191699,,,unfiltered,False
+Time-series trend,2021-11,2021-10-31,250,40,False,0,recent demand level,trend_level_7d,0,0,,,0.5522400199903199,0.18766124999584943,,,unfiltered,False
+Time-series trend,2021-11,2021-10-31,250,40,False,0,recent demand level,moving_mean_7d,0,0,,,0.5471597075267479,0.1874884105379495,,,unfiltered,False
+Time-series trend,2021-11,2021-10-31,250,40,False,0,recent demand level,trend_level_14d,0,0,,,0.49998452172987473,0.23108136618133213,,,unfiltered,False
+Time-series trend,2021-11,2021-10-31,250,40,False,0,recent demand level,moving_mean_14d,0,0,,,0.6123329227427334,0.13109146369648894,,,unfiltered,False
+Time-series trend,2021-11,2021-10-31,250,40,False,0,variability,prior_power_volatility,0,0,,,0.4100270711721846,0.2926597942595235,,,unfiltered,False
+Time-series trend,2021-11,2021-10-31,250,40,False,0,heat and humidity,peak_discomfort_index,0,0,,,0.13145913918382257,0.6530483911442294,,,unfiltered,False
+Time-series trend,2021-11,2021-10-31,250,40,False,0,heat and humidity,mean_input_discomfort_index,0,0,,,0.16188525619105687,0.6073207421566634,,,unfiltered,False
+Time-series trend,2021-11,2021-10-31,250,40,False,1,deviation from baseline,same_weekday_residual,,,,,0.6647105362943403,0.10251675011194072,0.0,0.10251675011194072,selected_at_step,True
+Time-series trend,2021-11,2021-10-31,250,40,False,1,deviation from baseline,recent_median_residual,,,,,0.7561113856145687,0.05533555348676544,0.0,0.05533555348676544,lower_rank,False
+Time-series trend,2021-11,2021-10-31,250,40,False,1,deviation from baseline,scaled_median_residual,,,,,0.8025269046248524,0.03208750733364296,0.0,0.03208750733364296,lower_rank,False
+Time-series trend,2021-11,2021-10-31,250,40,False,1,deviation from baseline,trend_residual_7d,,,,,0.8892304690333932,0.011320559834962274,0.0,0.011320559834962274,lower_rank,False
+Time-series trend,2021-11,2021-10-31,250,40,False,1,deviation from baseline,moving_mean_residual_7d,,,,,0.7685941755923389,0.04935809808795533,0.0,0.04935809808795533,lower_rank,False
+Time-series trend,2021-11,2021-10-31,250,40,False,1,deviation from baseline,trend_residual_14d,,,,,0.863691944318359,0.019238452337235312,0.0,0.019238452337235312,lower_rank,False
+Time-series trend,2021-11,2021-10-31,250,40,False,1,deviation from baseline,moving_mean_residual_14d,,,,,0.6942290085424063,0.08535335633191699,0.0,0.08535335633191699,lower_rank,False
+Time-series trend,2021-11,2021-10-31,250,40,False,2,recent demand level,trend_level_7d,,,,,0.5522400199903199,0.18766124999584943,0.42932352873007396,0.15307177379724465,lower_rank,False
+Time-series trend,2021-11,2021-10-31,250,40,False,2,recent demand level,moving_mean_7d,,,,,0.5471597075267479,0.1874884105379495,0.20756033428483542,0.1794111675078714,lower_rank,False
+Time-series trend,2021-11,2021-10-31,250,40,False,2,recent demand level,trend_level_14d,,,,,0.49998452172987473,0.23108136618133213,0.2563278669671839,0.2158984017860652,lower_rank,False
+Time-series trend,2021-11,2021-10-31,250,40,False,2,recent demand level,moving_mean_14d,,,,,0.6123329227427334,0.13109146369648894,0.285518330138468,0.1204047936036831,lower_rank,False
+Time-series trend,2021-11,2021-10-31,250,40,False,2,variability,prior_power_volatility,,,,,0.4100270711721846,0.2926597942595235,0.18155364781079797,0.28301322200748796,lower_rank,False
+Time-series trend,2021-11,2021-10-31,250,40,False,2,heat and humidity,peak_discomfort_index,,,,,0.13145913918382257,0.6530483911442294,0.080204440340686,0.6488474926365007,selected_at_step,True
+Time-series trend,2021-11,2021-10-31,250,40,False,2,heat and humidity,mean_input_discomfort_index,,,,,0.16188525619105687,0.6073207421566634,0.07753937437672642,0.6036693145117976,lower_rank,False
+Time-series trend,2021-11,2021-10-31,250,40,False,3,recent demand level,trend_level_7d,,,,,0.5522400199903199,0.18766124999584943,0.42932352873007396,0.15307177379724465,lower_rank,False
+Time-series trend,2021-11,2021-10-31,250,40,False,3,recent demand level,moving_mean_7d,,,,,0.5471597075267479,0.1874884105379495,0.20756033428483542,0.1794111675078714,lower_rank,False
+Time-series trend,2021-11,2021-10-31,250,40,False,3,recent demand level,trend_level_14d,,,,,0.49998452172987473,0.23108136618133213,0.2563278669671839,0.2158984017860652,lower_rank,False
+Time-series trend,2021-11,2021-10-31,250,40,False,3,recent demand level,moving_mean_14d,,,,,0.6123329227427334,0.13109146369648894,0.285518330138468,0.1204047936036831,lower_rank,False
+Time-series trend,2021-11,2021-10-31,250,40,False,3,variability,prior_power_volatility,,,,,0.4100270711721846,0.2926597942595235,0.18155364781079797,0.28301322200748796,selected_at_step,True
+Time-series trend,2021-12,2021-11-30,280,40,False,0,deviation from baseline,same_weekday_residual,0,0,,,0.6592966575587469,0.1068938587853423,,,unfiltered,False
+Time-series trend,2021-12,2021-11-30,280,40,False,0,deviation from baseline,recent_median_residual,0,0,,,0.7528218282186159,0.0570347527818047,,,unfiltered,False
+Time-series trend,2021-12,2021-11-30,280,40,False,0,deviation from baseline,scaled_median_residual,0,0,,,0.7980365423614806,0.03328358448660462,,,unfiltered,False
+Time-series trend,2021-12,2021-11-30,280,40,False,0,deviation from baseline,trend_residual_7d,0,0,,,0.8864914187844068,0.012140281935154928,,,unfiltered,False
+Time-series trend,2021-12,2021-11-30,280,40,False,0,deviation from baseline,moving_mean_residual_7d,0,0,,,0.7660160111300909,0.05085490482642763,,,unfiltered,False
+Time-series trend,2021-12,2021-11-30,280,40,False,0,deviation from baseline,trend_residual_14d,0,0,,,0.8602944464590285,0.020231285086246165,,,unfiltered,False
+Time-series trend,2021-12,2021-11-30,280,40,False,0,deviation from baseline,moving_mean_residual_14d,0,0,,,0.6911047260585337,0.08780822216914008,,,unfiltered,False
+Time-series trend,2021-12,2021-11-30,280,40,False,0,recent demand level,trend_level_7d,0,0,,,0.5374607717840615,0.19911047939178828,,,unfiltered,False
+Time-series trend,2021-12,2021-11-30,280,40,False,0,recent demand level,moving_mean_7d,0,0,,,0.5259079521036669,0.20420249292247417,,,unfiltered,False
+Time-series trend,2021-12,2021-11-30,280,40,False,0,recent demand level,trend_level_14d,0,0,,,0.4841471840413547,0.24463182000259864,,,unfiltered,False
+Time-series trend,2021-12,2021-11-30,280,40,False,0,recent demand level,moving_mean_14d,0,0,,,0.5847341677748498,0.1500607051290841,,,unfiltered,False
+Time-series trend,2021-12,2021-11-30,280,40,False,0,variability,prior_power_volatility,0,0,,,0.39247759686328676,0.3109615382651997,,,unfiltered,False
+Time-series trend,2021-12,2021-11-30,280,40,False,0,heat and humidity,peak_discomfort_index,0,0,,,0.11641435880968276,0.6769721952520209,,,unfiltered,False
+Time-series trend,2021-12,2021-11-30,280,40,False,0,heat and humidity,mean_input_discomfort_index,0,0,,,0.14300948173215833,0.6352492000012845,,,unfiltered,False
+Time-series trend,2021-12,2021-11-30,280,40,False,1,deviation from baseline,same_weekday_residual,,,,,0.6592966575587469,0.1068938587853423,0.0,0.1068938587853423,selected_at_step,True
+Time-series trend,2021-12,2021-11-30,280,40,False,1,deviation from baseline,recent_median_residual,,,,,0.7528218282186159,0.0570347527818047,0.0,0.0570347527818047,lower_rank,False
+Time-series trend,2021-12,2021-11-30,280,40,False,1,deviation from baseline,scaled_median_residual,,,,,0.7980365423614806,0.03328358448660462,0.0,0.03328358448660462,lower_rank,False
+Time-series trend,2021-12,2021-11-30,280,40,False,1,deviation from baseline,trend_residual_7d,,,,,0.8864914187844068,0.012140281935154928,0.0,0.012140281935154928,lower_rank,False
+Time-series trend,2021-12,2021-11-30,280,40,False,1,deviation from baseline,moving_mean_residual_7d,,,,,0.7660160111300909,0.05085490482642763,0.0,0.05085490482642763,lower_rank,False
+Time-series trend,2021-12,2021-11-30,280,40,False,1,deviation from baseline,trend_residual_14d,,,,,0.8602944464590285,0.020231285086246165,0.0,0.020231285086246165,lower_rank,False
+Time-series trend,2021-12,2021-11-30,280,40,False,1,deviation from baseline,moving_mean_residual_14d,,,,,0.6911047260585337,0.08780822216914008,0.0,0.08780822216914008,lower_rank,False
+Time-series trend,2021-12,2021-11-30,280,40,False,2,recent demand level,trend_level_7d,,,,,0.5374607717840615,0.19911047939178828,0.42932352873007396,0.16241069620283813,lower_rank,False
+Time-series trend,2021-12,2021-11-30,280,40,False,2,recent demand level,moving_mean_7d,,,,,0.5259079521036669,0.20420249292247417,0.20536144287610292,0.19559059539029577,lower_rank,False
+Time-series trend,2021-12,2021-11-30,280,40,False,2,recent demand level,trend_level_14d,,,,,0.4841471840413547,0.24463182000259864,0.2563278669671839,0.22855853692301792,lower_rank,False
+Time-series trend,2021-12,2021-11-30,280,40,False,2,recent demand level,moving_mean_14d,,,,,0.5847341677748498,0.1500607051290841,0.2777724869106005,0.13848238809710434,lower_rank,False
+Time-series trend,2021-12,2021-11-30,280,40,False,2,variability,prior_power_volatility,,,,,0.39247759686328676,0.3109615382651997,0.17286455079613292,0.30166933802591456,lower_rank,False
+Time-series trend,2021-12,2021-11-30,280,40,False,2,heat and humidity,peak_discomfort_index,,,,,0.11641435880968276,0.6769721952520209,0.08056283720143208,0.6725783947255551,selected_at_step,True
+Time-series trend,2021-12,2021-11-30,280,40,False,2,heat and humidity,mean_input_discomfort_index,,,,,0.14300948173215833,0.6352492000012845,0.07594198767402566,0.6315856000313076,lower_rank,False
+Time-series trend,2021-12,2021-11-30,280,40,False,3,recent demand level,trend_level_7d,,,,,0.5374607717840615,0.19911047939178828,0.42932352873007396,0.16241069620283813,lower_rank,False
+Time-series trend,2021-12,2021-11-30,280,40,False,3,recent demand level,moving_mean_7d,,,,,0.5259079521036669,0.20420249292247417,0.20536144287610292,0.19559059539029577,lower_rank,False
+Time-series trend,2021-12,2021-11-30,280,40,False,3,recent demand level,trend_level_14d,,,,,0.4841471840413547,0.24463182000259864,0.2563278669671839,0.22855853692301792,lower_rank,False
+Time-series trend,2021-12,2021-11-30,280,40,False,3,recent demand level,moving_mean_14d,,,,,0.5847341677748498,0.1500607051290841,0.2777724869106005,0.13848238809710434,lower_rank,False
+Time-series trend,2021-12,2021-11-30,280,40,False,3,variability,prior_power_volatility,,,,,0.39247759686328676,0.3109615382651997,0.17286455079613292,0.30166933802591456,selected_at_step,True
+Time-series trend,final_refit,2021-12-31,311,40,False,0,deviation from baseline,same_weekday_residual,0,0,,,0.6581874732351989,0.10890219672630086,,,unfiltered,False
+Time-series trend,final_refit,2021-12-31,311,40,False,0,deviation from baseline,recent_median_residual,0,0,,,0.7507502465004667,0.058821574103578356,,,unfiltered,False
+Time-series trend,final_refit,2021-12-31,311,40,False,0,deviation from baseline,scaled_median_residual,0,0,,,0.8027263536497942,0.03162817341559443,,,unfiltered,False
+Time-series trend,final_refit,2021-12-31,311,40,False,0,deviation from baseline,trend_residual_7d,0,0,,,0.881634192673726,0.013525654788839048,,,unfiltered,False
+Time-series trend,final_refit,2021-12-31,311,40,False,0,deviation from baseline,moving_mean_residual_7d,0,0,,,0.7633971910564354,0.05283173045063172,,,unfiltered,False
+Time-series trend,final_refit,2021-12-31,311,40,False,0,deviation from baseline,trend_residual_14d,0,0,,,0.8512982208005722,0.022992799533790187,,,unfiltered,False
+Time-series trend,final_refit,2021-12-31,311,40,False,0,deviation from baseline,moving_mean_residual_14d,0,0,,,0.6904628163762794,0.08929778678544331,,,unfiltered,False
+Time-series trend,final_refit,2021-12-31,311,40,False,0,recent demand level,trend_level_7d,0,0,,,0.5219952135639034,0.21265053343378648,,,unfiltered,False
+Time-series trend,final_refit,2021-12-31,311,40,False,0,recent demand level,moving_mean_7d,0,0,,,0.5068061183993018,0.22122004844711796,,,unfiltered,False
+Time-series trend,final_refit,2021-12-31,311,40,False,0,recent demand level,trend_level_14d,0,0,,,0.46762472758969653,0.26027606669900194,,,unfiltered,False
+Time-series trend,final_refit,2021-12-31,311,40,False,0,recent demand level,moving_mean_14d,0,0,,,0.56318099742204,0.16709435894402136,,,unfiltered,False
+Time-series trend,final_refit,2021-12-31,311,40,False,0,variability,prior_power_volatility,0,0,,,0.37564367480571736,0.32785094866260023,,,unfiltered,False
+Time-series trend,final_refit,2021-12-31,311,40,False,0,heat and humidity,peak_discomfort_index,0,0,,,0.10527373549986718,0.6953477667353738,,,unfiltered,False
+Time-series trend,final_refit,2021-12-31,311,40,False,0,heat and humidity,mean_input_discomfort_index,0,0,,,0.1287523324301929,0.657349960097948,,,unfiltered,False
+Time-series trend,final_refit,2021-12-31,311,40,False,1,deviation from baseline,same_weekday_residual,,,,,0.6581874732351989,0.10890219672630086,0.0,0.10890219672630086,selected_at_step,True
+Time-series trend,final_refit,2021-12-31,311,40,False,1,deviation from baseline,recent_median_residual,,,,,0.7507502465004667,0.058821574103578356,0.0,0.058821574103578356,lower_rank,False
+Time-series trend,final_refit,2021-12-31,311,40,False,1,deviation from baseline,scaled_median_residual,,,,,0.8027263536497942,0.03162817341559443,0.0,0.03162817341559443,lower_rank,False
+Time-series trend,final_refit,2021-12-31,311,40,False,1,deviation from baseline,trend_residual_7d,,,,,0.881634192673726,0.013525654788839048,0.0,0.013525654788839048,lower_rank,False
+Time-series trend,final_refit,2021-12-31,311,40,False,1,deviation from baseline,moving_mean_residual_7d,,,,,0.7633971910564354,0.05283173045063172,0.0,0.05283173045063172,lower_rank,False
+Time-series trend,final_refit,2021-12-31,311,40,False,1,deviation from baseline,trend_residual_14d,,,,,0.8512982208005722,0.022992799533790187,0.0,0.022992799533790187,lower_rank,False
+Time-series trend,final_refit,2021-12-31,311,40,False,1,deviation from baseline,moving_mean_residual_14d,,,,,0.6904628163762794,0.08929778678544331,0.0,0.08929778678544331,lower_rank,False
+Time-series trend,final_refit,2021-12-31,311,40,False,2,recent demand level,trend_level_7d,,,,,0.5219952135639034,0.21265053343378648,0.42932352873007396,0.17345506518985626,lower_rank,False
+Time-series trend,final_refit,2021-12-31,311,40,False,2,recent demand level,moving_mean_7d,,,,,0.5068061183993018,0.22122004844711796,0.2120670972405601,0.2112712400537309,lower_rank,False
+Time-series trend,final_refit,2021-12-31,311,40,False,2,recent demand level,trend_level_14d,,,,,0.46762472758969653,0.26027606669900194,0.2563278669671839,0.24317489441958035,lower_rank,False
+Time-series trend,final_refit,2021-12-31,311,40,False,2,recent demand level,moving_mean_14d,,,,,0.56318099742204,0.16709435894402136,0.28163494439750913,0.15384072816020689,lower_rank,False
+Time-series trend,final_refit,2021-12-31,311,40,False,2,variability,prior_power_volatility,,,,,0.37564367480571736,0.32785094866260023,0.1766481061275735,0.31762050622832283,lower_rank,False
+Time-series trend,final_refit,2021-12-31,311,40,False,2,heat and humidity,peak_discomfort_index,,,,,0.10527373549986718,0.6953477667353738,0.10426581368875709,0.6877883909046267,selected_at_step,True
+Time-series trend,final_refit,2021-12-31,311,40,False,2,heat and humidity,mean_input_discomfort_index,,,,,0.1287523324301929,0.657349960097948,0.09928034540972543,0.6508707330368704,lower_rank,False
+Time-series trend,final_refit,2021-12-31,311,40,False,3,recent demand level,trend_level_7d,,,,,0.5219952135639034,0.21265053343378648,0.42932352873007396,0.17345506518985626,lower_rank,False
+Time-series trend,final_refit,2021-12-31,311,40,False,3,recent demand level,moving_mean_7d,,,,,0.5068061183993018,0.22122004844711796,0.2120670972405601,0.2112712400537309,lower_rank,False
+Time-series trend,final_refit,2021-12-31,311,40,False,3,recent demand level,trend_level_14d,,,,,0.46762472758969653,0.26027606669900194,0.2563278669671839,0.24317489441958035,lower_rank,False
+Time-series trend,final_refit,2021-12-31,311,40,False,3,recent demand level,moving_mean_14d,,,,,0.56318099742204,0.16709435894402136,0.28163494439750913,0.15384072816020689,lower_rank,False
+Time-series trend,final_refit,2021-12-31,311,40,False,3,variability,prior_power_volatility,,,,,0.37564367480571736,0.32785094866260023,0.2148464987565267,0.3127176708128066,selected_at_step,True

@@ -8,6 +8,7 @@ from itertools import chain
 from math import exp, log, pi
 from operator import itemgetter
 from statistics import fmean, linear_regression, median, pstdev
+from typing import NamedTuple
 
 
 def discomfort_index(temperature_c, humidity_percent):
@@ -93,6 +94,10 @@ def power_trend_rows(instances, *, history=()):
         previous_day = day
 
 
+class ZeroVarianceError(ValueError):
+    """One class has no variation in a feature of the unsmoothed Gaussian model."""
+
+
 def training(instances, labels, *, features=DEFAULT_FEATURES, threshold=DEFAULT_THRESHOLD):
     """Fit a Gaussian likelihood for each feature within each class."""
     if len(instances) != len(labels):
@@ -118,7 +123,7 @@ def training(instances, labels, *, features=DEFAULT_FEATURES, threshold=DEFAULT_
             mean = sum(values) / len(values)
             variance = sum((value - mean) ** 2 for value in values) / len(values)
             if variance == 0 or min(values) == max(values):
-                raise ValueError(f"Cannot fit a Gaussian for {name}: class {label} has zero variance")
+                raise ZeroVarianceError(f"Cannot fit a Gaussian for {name}: class {label} has zero variance")
             gaussians.append((mean, variance))
         classes[label] = (log_prior, gaussians)
 
@@ -148,43 +153,37 @@ def outlier_probability(instance, parameters):
 def predict(instance, parameters):
     return int(outlier_probability(instance, parameters) >= parameters["threshold"])
 
+
+class Metrics(NamedTuple):
+    accuracy: float
+    precision: float
+    recall: float
+    f1: float
+
+
+def classification_metrics(labels, predictions):
+    if len(labels) != len(predictions):
+        raise ValueError("Labels and predictions must have the same length")
+    if not labels:
+        raise ValueError("No observations to evaluate")
+    true_positives = sum(label == prediction == 1 for label, prediction in zip(labels, predictions))
+    predicted_positives = sum(predictions)
+    actual_positives = sum(labels)
+    f1_denominator = predicted_positives + actual_positives
+    correct = sum(label == prediction for label, prediction in zip(labels, predictions))
+    return Metrics(
+        correct / len(labels),
+        true_positives / predicted_positives if predicted_positives else 0.0,
+        true_positives / actual_positives if actual_positives else 0.0,
+        2 * true_positives / f1_denominator if f1_denominator else 0.0,
+    )
+
+
 def report(predictions, answers):
-    if len(predictions) != len(answers):
-        logging.error("The lengths of two arguments should be same")
-        sys.exit(1)
+    metrics = classification_metrics(answers, predictions)
+    for name, value in metrics._asdict().items():
+        logging.info("%s: %.1f%%", name, 100 * value)
 
-    # accuracy
-    correct = 0
-    for idx in range(len(predictions)):
-        if predictions[idx] == answers[idx]:
-            correct += 1
-    accuracy = round(correct / len(answers), 2) * 100
-
-    # precision
-    tp = 0
-    fp = 0
-    for idx in range(len(predictions)):
-        if predictions[idx] == 1:
-            if answers[idx] == 1:
-                tp += 1
-            else:
-                fp += 1
-    precision = round(tp / (tp + fp), 2) * 100
-
-    # recall
-    tp = 0
-    fn = 0
-    for idx in range(len(answers)):
-        if answers[idx] == 1:
-            if predictions[idx] == 1:
-                tp += 1
-            else:
-                fn += 1
-    recall = round(tp / (tp + fn), 2) * 100
-
-    logging.info("accuracy: {}%".format(accuracy))
-    logging.info("precision: {}%".format(precision))
-    logging.info("recall: {}%".format(recall))
 
 def load_raw_data(fname):
     instances = []
