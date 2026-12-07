@@ -1,15 +1,19 @@
 """Time-ordered validation, threshold tuning and CSV output."""
 
 import csv
+import sys
 from itertools import groupby
 from pathlib import Path
+
+AUTO_DIR = Path(__file__).resolve().parent
+DATA_DIR = AUTO_DIR.parent
+sys.path.insert(0, str(DATA_DIR))
 
 from bayes import (
     DEFAULT_THRESHOLD, classification_metrics, outlier_probability, power_trend_rows, training,
 )
 
-DATA_DIR = Path(__file__).resolve().parent
-RESULTS = DATA_DIR / "results"
+RESULTS = AUTO_DIR / "results"
 THRESHOLDS = tuple(step / 100 for step in range(1, 100))
 
 

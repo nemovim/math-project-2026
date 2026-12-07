@@ -1,4 +1,4 @@
-"""Gaussian Naïve Bayes for the four candidate features in Project 2."""
+"""Shared Gaussian Naive Bayes model and features for Project 2."""
 
 import csv
 from collections import deque
@@ -19,6 +19,7 @@ def discomfort_index(temperature_c, humidity_percent):
 
 POWER_COLUMN = 7
 HISTORY_DAYS = 14
+DEFAULT_FEATURES = ("power", "peak_discomfort_index")
 DEFAULT_THRESHOLD = 0.50
 FEATURES = {
     "power": itemgetter(POWER_COLUMN),
@@ -48,7 +49,7 @@ def power_trend_rows(instances, *, history=()):
         previous_day = day
 
 
-def training(instances, labels, *, features=("power", "peak_discomfort_index"), threshold=DEFAULT_THRESHOLD):
+def training(instances, labels, *, features=DEFAULT_FEATURES, threshold=DEFAULT_THRESHOLD):
     """Fit a Gaussian likelihood for each feature within each class."""
     if len(instances) != len(labels):
         raise ValueError("Training rows and labels must have the same length")
@@ -140,9 +141,3 @@ def load_raw_data(fname):
             instances.append([row[0], *map(float, row[1:8])])
             labels.append(int(row[8]))
     return instances, labels
-
-
-if __name__ == "__main__":
-    # Keep the course command line (-t training.csv -u testing.csv).
-    from f1_auto import main
-    main()

@@ -2,10 +2,8 @@
 
 import math
 from collections import Counter
-from itertools import groupby
 from pathlib import Path
 from statistics import NormalDist
-from typing import NamedTuple
 
 import matplotlib
 import numpy as np
@@ -15,94 +13,25 @@ import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 from matplotlib.patches import Patch
 
-from bayes import (
-    DEFAULT_FEATURES,
-    DEFAULT_THRESHOLD,
-    FEATURES,
-    TREND_WINDOWS,
-    load_raw_data,
-    outlier_probability,
-    power_trend_rows,
-    training,
+from evaluation import (
+    PRIMARY_FEATURE_SETS,
+    RESULT_FEATURE_SETS,
+    THRESHOLDS,
+    run_experiment,
+    test_result,
 )
+from bayes import DEFAULT_THRESHOLD, FEATURES
 
 
-DATA_DIR = Path(__file__).resolve().parent.parent
 PLOT_DIR = Path(__file__).resolve().parent / "plots"
 FIGURE_SIZE = (12, 4.6)
 COMPARISON_FIGURE_SIZE = (12, 8.0)
-TREND_FEATURES = ("moving_mean_residual_7d", "prior_power_volatility")
-PRIMARY_FEATURE_SETS = {
-    "Daily electricity use\n+ discomfort index": DEFAULT_FEATURES,
-    "Deviation from prior 7-day mean\n+ prior 14-day standard deviation": TREND_FEATURES,
-}
-RESULT_FEATURE_SETS = {
-    **PRIMARY_FEATURE_SETS,
-    "Discomfort index only": ("peak_discomfort_index",),
-}
-THRESHOLDS = tuple(step / 100 for step in range(1, 100))
 FEATURE_DISPLAY = {
     "power": ("Daily electricity use", (35, 535)),
     "peak_discomfort_index": ("Discomfort index", (22, 103)),
     "moving_mean_residual_7d": ("Deviation from prior 7-day mean", (-185, 210)),
     "prior_power_volatility": ("Prior 14-day standard deviation", (0, 107)),
 }
-
-
-class Scores(NamedTuple):
-    precision: float
-    recall: float
-    f1: float
-
-
-def prepare_data(rows, labels, *, history=()):
-    indexed_rows = list(power_trend_rows(rows, history=history))
-    return [row for _, row in indexed_rows], [labels[index] for index, _ in indexed_rows]
-
-
-def monthly_folds(rows, labels):
-    start = 0
-    for _, month in groupby(rows, key=lambda row: row[0][:7]):
-        stop = start + sum(1 for _ in month)
-        earlier_labels = labels[:start]
-        # Both classes need at least two earlier observations to estimate variance.
-        if min(earlier_labels.count(0), earlier_labels.count(1)) >= 2:
-            yield start, stop
-        start = stop
-
-
-def classification_scores(labels, predictions):
-    true_positives = sum(label == prediction == 1 for label, prediction in zip(labels, predictions))
-    predicted_positives = sum(predictions)
-    actual_positives = sum(labels)
-    f1_denominator = predicted_positives + actual_positives
-    return Scores(
-        true_positives / predicted_positives if predicted_positives else 0.0,
-        true_positives / actual_positives if actual_positives else 0.0,
-        2 * true_positives / f1_denominator if f1_denominator else 0.0,
-    )
-
-
-def tune_thresholds(rows, labels, feature_sets):
-    folds = list(monthly_folds(rows, labels))
-    if not folds or set(labels[folds[0][0]:]) != {0, 1}:
-        raise ValueError("Forward validation needs prior power history and both classes in fit and validation")
-
-    validation, thresholds = {}, {}
-    for features in feature_sets:
-        probabilities, answers = [], []
-        for start, stop in folds:
-            model = training(rows[:start], labels[:start], features=features)
-            probabilities.extend(outlier_probability(row, model) for row in rows[start:stop])
-            answers.extend(labels[start:stop])
-        scores = {
-            threshold: classification_scores(answers, [int(p >= threshold) for p in probabilities])
-            for threshold in THRESHOLDS
-        }
-        validation[features] = scores
-        # Prefer the threshold closest to 0.50 when F1 scores tie.
-        thresholds[features] = max(scores, key=lambda value: (scores[value].f1, -abs(value - DEFAULT_THRESHOLD)))
-    return validation, thresholds, len(folds)
 
 
 def save_figure(figure, filename):
@@ -223,9 +152,8 @@ def plot_thresholds(validation, thresholds, fold_count):
 
 
 def test_result_cells(labels, predictions):
-    scores = classification_scores(labels, predictions)
-    counts = Counter(zip(labels, predictions))
-    return f"{scores.f1:.1%}", f"{counts[1, 1]}/{sum(labels)}", str(counts[0, 1])
+    f1, detected, false_alarms = test_result(labels, predictions)
+    return f"{f1:.1%}", f"{detected}/{sum(labels)}", str(false_alarms)
 
 
 def plot_results_table(tuned_thresholds, test_labels, default_predictions, tuned_predictions):
@@ -273,50 +201,27 @@ def plot_results_table(tuned_thresholds, test_labels, default_predictions, tuned
     save_figure(figure, "model-results.png")
 
 
-def predictions_at_thresholds(probabilities, thresholds):
-    return {
-        features: [int(value >= thresholds[features]) for value in values]
-        for features, values in probabilities.items()
-    }
-
-
 def main():
-    raw_train_rows, raw_train_labels = load_raw_data(DATA_DIR / "training.csv")
-    train_rows, train_labels = prepare_data(raw_train_rows, raw_train_labels)
-    test_rows, test_labels = prepare_data(
-        *load_raw_data(DATA_DIR / "testing.csv"), history=raw_train_rows[-max(TREND_WINDOWS):],
-    )
-    feature_sets = RESULT_FEATURE_SETS.values()
-    validation, tuned_thresholds, fold_count = tune_thresholds(train_rows, train_labels, feature_sets)
-
+    result = run_experiment()
     plt.style.use("default")
     PLOT_DIR.mkdir(exist_ok=True)
-    models = {
-        features: training(train_rows, train_labels, features=features)
-        for features in feature_sets
-    }
-    test_probabilities = {
-        features: [outlier_probability(row, model) for row in test_rows]
-        for features, model in models.items()
-    }
     fitted_models = {}
     for features in PRIMARY_FEATURE_SETS.values():
-        model = models[features]
+        model = result.models[features]
         curves = {
             label: tuple(NormalDist(mean, math.sqrt(variance)) for mean, variance in stats)
             for label, (_, stats) in model["classes"].items()
         }
         fitted_models[features] = model, curves
     plot_densities(fitted_models)
-    plot_thresholds(validation, tuned_thresholds, fold_count)
-
-    default_thresholds = dict.fromkeys(feature_sets, DEFAULT_THRESHOLD)
-    default_predictions = predictions_at_thresholds(test_probabilities, default_thresholds)
-    tuned_predictions = predictions_at_thresholds(test_probabilities, tuned_thresholds)
+    plot_thresholds(result.validation, result.tuned_thresholds, result.validation_months)
     plot_decision_regions(
-        test_rows, test_labels, fitted_models, default_predictions, tuned_thresholds, tuned_predictions,
+        result.test_rows, result.test_labels, fitted_models,
+        result.default_predictions, result.tuned_thresholds, result.tuned_predictions,
     )
-    plot_results_table(tuned_thresholds, test_labels, default_predictions, tuned_predictions)
+    plot_results_table(
+        result.tuned_thresholds, result.test_labels, result.default_predictions, result.tuned_predictions,
+    )
 
 
 if __name__ == "__main__":

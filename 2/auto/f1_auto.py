@@ -4,7 +4,6 @@ import argparse
 import logging
 from itertools import combinations, groupby
 
-from bayes import FEATURES, HISTORY_DAYS, classification_metrics, load_raw_data, outlier_probability, training
 from experiment import (
     DATA_DIR,
     RESULTS,
@@ -14,6 +13,7 @@ from experiment import (
     threshold_rank,
     validate_feature_set,
 )
+from bayes import FEATURES, HISTORY_DAYS, classification_metrics, load_raw_data, outlier_probability, training
 
 
 CANDIDATES = tuple(FEATURES)
